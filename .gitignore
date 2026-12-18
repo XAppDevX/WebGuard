@@ -1,0 +1,18 @@
+# Gradle / Android build artifacts
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+
+# Private release signing keystore (NEVER commit to GitHub)
+*.jks
+*.keystore
+keystore.properties
+
+# Local build outputs & recordings (attach signed APKs to GitHub Releases instead)
+/WebGuard-v*.apk
+/WebGuard-Setup-Walkthrough*.mp4
+/native-build/

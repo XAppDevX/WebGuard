@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/wg_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Zero-Trust Policy Card (ON by default!) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardZeroTrust"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/wg_primary_container"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/wg_outline_accent"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchBlockAllWeb"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Zero-Trust Mode (Block All Unless Approved)"
+                    android:textColor="@color/wg_primary"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvZeroTrustExplain"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Every website on the internet (Google, YouTube, X/Twitter, TikTok, and all other sites) is BLOCKED unless you approve it below."
+                    android:textColor="@color/wg_on_primary_container"
+                    android:textSize="12sp" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchEssentialAndroid"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Keep Calls, Texts &amp; Wi-Fi Status Working"
+                    android:textColor="@color/wg_text_primary" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Approved Websites -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:fontFamily="monospace"
+            android:text="APPROVED WEBSITES (ALLOWED)"
+            android:textColor="@color/wg_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="8dp"
+            android:text="Add any website you WANT your child to access (like a school site). You can turn each one on or off anytime."
+            android:textColor="@color/wg_text_secondary"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:hint="e.g. khanacademy.org or school.edu"
+                app:boxBackgroundColor="@color/wg_card"
+                app:boxStrokeColor="@color/wg_primary">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etAddAllowedDomain"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textUri"
+                    android:singleLine="true"
+                    android:textColor="@color/wg_text_primary" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.webguard.parental.ui.GlowBubbleButton
+                android:id="@+id/btnAddAllowedDomain"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Allow"
+                app:glowVariant="google" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/containerAllowedDomains"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical" />
+
+        <!-- Popular Websites -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvPopularHeader"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="monospace"
+                android:text="POPULAR WEBSITES"
+                android:textColor="@color/wg_primary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBlockAllPopular"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minWidth="0dp"
+                android:text="Block All"
+                android:textColor="@color/wg_secondary" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvPopularHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:text="Zero-Trust is ON: all sites below are BLOCKED. Turn a switch ON only to allow that site."
+            android:textColor="@color/wg_text_secondary"
+            android:textSize="12sp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/wg_card"
+            app:cardCornerRadius="14dp"
+            app:strokeColor="@color/wg_outline"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:id="@+id/containerPopularSites"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10dp" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Custom Blocked Websites (shown when Zero-Trust Mode is turned OFF) -->
+        <LinearLayout
+            android:id="@+id/sectionCustomBlocklist"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:text="BLOCK A SPECIFIC WEBSITE"
+                android:textColor="@color/wg_primary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="8dp"
+                android:text="Add any website to block while Zero-Trust Mode is off."
+                android:textColor="@color/wg_text_secondary"
+                android:textSize="12sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:hint="e.g. netflix.com or example.org"
+                    app:boxBackgroundColor="@color/wg_card"
+                    app:boxStrokeColor="@color/wg_primary">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etAddBlockedDomain"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="textUri"
+                        android:singleLine="true"
+                        android:textColor="@color/wg_text_primary" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.webguard.parental.ui.GlowBubbleButton
+                    android:id="@+id/btnAddBlockedDomain"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Block"
+                    app:glowVariant="danger" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/containerCustomBlocked"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

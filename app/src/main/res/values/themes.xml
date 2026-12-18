@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WebGuard" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/wg_primary</item>
+        <item name="colorOnPrimary">@color/wg_on_primary</item>
+        <item name="colorPrimaryContainer">@color/wg_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/wg_on_primary_container</item>
+        <item name="colorSecondary">@color/wg_secondary</item>
+        <item name="colorSecondaryContainer">@color/wg_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/wg_on_secondary_container</item>
+        <item name="colorError">@color/wg_danger</item>
+        <item name="android:colorBackground">@color/wg_bg</item>
+        <item name="colorSurface">@color/wg_card</item>
+        <item name="colorSurfaceVariant">@color/wg_card_elevated</item>
+        <item name="colorOnSurface">@color/wg_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/wg_text_secondary</item>
+        <item name="colorOutline">@color/wg_outline</item>
+        <item name="android:statusBarColor">@color/wg_bg</item>
+        <item name="android:navigationBarColor">@color/wg_card</item>
+        <item name="android:windowBackground">@color/wg_bg</item>
+    </style>
+
+    <style name="Theme.WebGuard.Overlay" parent="Theme.WebGuard">
+        <item name="android:statusBarColor">#1A070A</item>
+    </style>
+</resources>

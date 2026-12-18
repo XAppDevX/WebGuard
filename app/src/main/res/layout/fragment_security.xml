@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/wg_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Top Header Row: Version Number + GitHub Download Update Button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:text="SETTINGS"
+                    android:textColor="@color/wg_primary"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvAppVersion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:text="Version v1.7.0"
+                    android:textColor="@color/wg_text_secondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/btnCheckUpdates"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:contentDescription="Check for updates on GitHub"
+                android:focusable="true"
+                app:cardBackgroundColor="@color/wg_primary_container"
+                app:cardCornerRadius="22dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/wg_primary"
+                app:strokeWidth="1.5dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="9dp">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:contentDescription="Download update"
+                        android:src="@drawable/ic_download" />
+
+                    <TextView
+                        android:id="@+id/tvUpdateBtnLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:text="Update"
+                        android:textColor="@color/wg_primary"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <!-- App Icon Picker (Dragon default / Axolotl) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:text="APP ICON"
+            android:textColor="@color/wg_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="8dp"
+            android:text="Choose the icon shown on your phone's home screen (Dragon is default)."
+            android:textColor="@color/wg_text_secondary"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardIconDragon"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true"
+                app:cardBackgroundColor="@color/wg_card"
+                app:cardCornerRadius="16dp"
+                app:strokeColor="@color/wg_primary"
+                app:strokeWidth="2dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <ImageView
+                        android:layout_width="76dp"
+                        android:layout_height="76dp"
+                        android:contentDescription="Dragon icon"
+                        android:src="@drawable/ic_preview_dragon" />
+
+                    <TextView
+                        android:id="@+id/tvIconDragonLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Dragon (Active)"
+                        android:textColor="@color/wg_primary"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardIconAxolotl"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:focusable="true"
+                app:cardBackgroundColor="@color/wg_card"
+                app:cardCornerRadius="16dp"
+                app:strokeColor="@color/wg_outline"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <ImageView
+                        android:layout_width="76dp"
+                        android:layout_height="76dp"
+                        android:contentDescription="Axolotl icon"
+                        android:src="@drawable/ic_preview_axolotl" />
+
+                    <TextView
+                        android:id="@+id/tvIconAxolotlLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Axolotl"
+                        android:textColor="@color/wg_text_secondary"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <!-- Guided Help Card -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:text="SETUP &amp; PARENT CONTROLS"
+            android:textColor="@color/wg_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:cardBackgroundColor="@color/wg_card"
+            app:cardCornerRadius="14dp"
+            app:strokeColor="@color/wg_outline"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <com.webguard.parental.ui.GlowBubbleButton
+                    android:id="@+id/btnRunGuidedSetup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Open Step-by-Step Setup Guide"
+                    app:glowVariant="google" />
+
+                <com.webguard.parental.ui.GlowBubbleButton
+                    android:id="@+id/btnWatchSetupVideoSettings"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="▶  Watch Setup Video (35s)"
+                    app:glowVariant="matrix" />
+
+                <com.webguard.parental.ui.GlowBubbleButton
+                    android:id="@+id/btnChangePin"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Change Parent PIN"
+                    app:glowVariant="subtle" />
+
+                <com.webguard.parental.ui.GlowBubbleButton
+                    android:id="@+id/btnOpenVpnSettings"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Keep Blocker Always On (Phone VPN)"
+                    app:glowVariant="subtle" />
+
+                <com.webguard.parental.ui.GlowBubbleButton
+                    android:id="@+id/btnEnableDeviceAdmin"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Prevent App Uninstall"
+                    app:glowVariant="matrix" />
+
+                <TextView
+                    android:id="@+id/tvDeviceAdminStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/wg_text_secondary"
+                    android:textSize="12sp" />
+
+                <com.webguard.parental.ui.GlowBubbleButton
+                    android:id="@+id/btnRevertAllChanges"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Revert All Changes"
+                    app:glowVariant="danger" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Simple Phone Checklist -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:fontFamily="monospace"
+            android:text="QUICK CHECKLIST"
+            android:textColor="@color/wg_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:cardBackgroundColor="@color/wg_card"
+            app:cardCornerRadius="14dp"
+            app:strokeColor="@color/wg_outline"
+            app:strokeWidth="1dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="5dp"
+                android:padding="14dp"
+                android:text="1. Run the Step-by-Step Setup Guide above so both blockers show ON.\n2. Tap 'Keep Blocker Always On' → tap the gear icon next to WebGuard → turn ON 'Always-on VPN' and 'Block connections without VPN'.\n3. Tap 'Prevent App Uninstall' so your child can't delete WebGuard.\n4. Approve any safe school sites in the Websites tab (everything else stays blocked under Zero-Trust).\n5. Tap 'Lock &amp; Exit' on the Home tab before handing the phone back."
+                android:textColor="@color/wg_text_secondary"
+                android:textSize="13sp" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Collapsible Advanced Section -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnToggleAdvanced"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Show Advanced Computer Lock (Optional) ▾"
+            android:textColor="@color/wg_secondary" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardAdvancedDeviceOwner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:visibility="gone"
+            app:cardBackgroundColor="@color/wg_card"
+            app:cardCornerRadius="14dp"
+            app:strokeColor="@color/wg_outline"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:id="@+id/tvDeviceOwnerStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <!-- Shown when NOT Device Owner -->
+                <LinearLayout
+                    android:id="@+id/layoutDeviceOwnerSetup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Most parents do NOT need this — WebGuard already works on its own. If someone technical is helping you set up an extra-strict computer lock (hiding Chrome completely and blocking Safe Mode), they can run this ADB command from a computer:"
+                        android:textColor="@color/wg_text_secondary"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tvAdbCommand"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:background="#0D120F"
+                        android:fontFamily="monospace"
+                        android:padding="10dp"
+                        android:textColor="@color/wg_primary"
+                        android:textIsSelectable="true"
+                        android:textSize="11sp" />
+
+                    <com.webguard.parental.ui.GlowBubbleButton
+                        android:id="@+id/btnCopyAdb"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:text="Copy Command"
+                        app:glowVariant="subtle" />
+                </LinearLayout>
+
+                <!-- Shown when Device Owner IS active -->
+                <LinearLayout
+                    android:id="@+id/layoutDeviceOwnerControls"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/switchDoLockVpn"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Lock Blocker Always On (Cannot be turned off)"
+                        android:textColor="@color/wg_text_primary" />
+
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/switchDoBlockUninstall"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Completely Block Uninstalling WebGuard"
+                        android:textColor="@color/wg_text_primary" />
+
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/switchDoHardLocks"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Block Safe Mode, Guest Profiles &amp; Factory Reset"
+                        android:textColor="@color/wg_text_primary" />
+
+                    <com.webguard.parental.ui.GlowBubbleButton
+                        android:id="@+id/btnReleaseDeviceOwner"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="Remove Extra Lock &amp; Restore Phone"
+                        app:glowVariant="danger" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>

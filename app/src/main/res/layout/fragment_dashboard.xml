@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/wg_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Failed Login Attempt Alert Banner -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardFailedLoginAlert"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone"
+            app:cardBackgroundColor="@color/wg_danger_container"
+            app:cardCornerRadius="14dp"
+            app:strokeColor="@color/wg_danger"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:id="@+id/tvFailedLoginTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⚠ Failed Login Attempt Detected"
+                    android:textColor="@color/wg_danger"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvFailedLoginDetail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/wg_text_primary"
+                    android:textSize="13sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <com.webguard.parental.ui.GlowBubbleButton
+                        android:id="@+id/btnViewFailedLogins"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="8dp"
+                        android:layout_weight="1"
+                        android:text="View Activity"
+                        app:glowVariant="danger" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnDismissFailedLogins"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Dismiss"
+                        android:textColor="@color/wg_text_secondary" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Protection Status Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/wg_primary_container"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/wg_outline_accent"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:id="@+id/tvStatusHeadline"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Child Protection is ON"
+                    android:textColor="@color/wg_primary"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvStatusSummary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/wg_on_primary_container"
+                    android:textSize="13sp" />
+
+                <com.webguard.parental.ui.GlowBubbleButton
+                    android:id="@+id/btnLaunchGuidedSetup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Finish Guided Setup"
+                    android:visibility="gone"
+                    app:glowVariant="google" />
+
+                <LinearLayout
+                    android:id="@+id/layoutAdminPauseBanner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:id="@+id/tvAdminPauseStatus"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textColor="@color/wg_warning"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <com.webguard.parental.ui.GlowBubbleButton
+                        android:id="@+id/btnResumeNow"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Turn Back ON"
+                        app:glowVariant="matrix" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Setup Checklist -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="8dp"
+            android:fontFamily="monospace"
+            android:text="SETUP CHECKLIST"
+            android:textColor="@color/wg_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/wg_card"
+            app:cardCornerRadius="14dp"
+            app:strokeColor="@color/wg_outline"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <!-- Step 1: Website Blocker -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="8dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="1. Website Blocker"
+                            android:textColor="@color/wg_text_primary"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvVpnStatus"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Off"
+                            android:textColor="@color/wg_text_secondary"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+
+                    <com.webguard.parental.ui.GlowBubbleButton
+                        android:id="@+id/btnToggleVpn"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Turn On"
+                        app:glowVariant="google" />
+                </LinearLayout>
+
+                <!-- Inline VPN Settings redirect button when another VPN blocks WebGuard -->
+                <com.webguard.parental.ui.GlowBubbleButton
+                    android:id="@+id/btnDashboardOpenVpnSettings"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Open Phone VPN Settings (Turn Off Other VPN) →"
+                    android:visibility="gone"
+                    app:glowVariant="danger" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="12dp"
+                    android:background="@color/wg_outline" />
+
+                <!-- Step 2: Browser & Hidden Web Blocker -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="8dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="2. Browser &amp; Hidden Web Blocker"
+                            android:textColor="@color/wg_text_primary"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvAccessibilityStatus"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Off — closes browsers and in-app web pages"
+                            android:textColor="@color/wg_text_secondary"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+
+                    <com.webguard.parental.ui.GlowBubbleButton
+                        android:id="@+id/btnOpenAccessibility"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Turn On"
+                        app:glowVariant="subtle" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvAndroid15Hint"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:background="@color/wg_warning_container"
+                    android:padding="10dp"
+                    android:text="Grayed out? Tap here → tap the 3 dots (⋮) in the top right → tap 'Allow restricted settings', then tap Turn On above."
+                    android:textColor="@color/wg_warning"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- What WebGuard Blocks -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="8dp"
+            android:fontFamily="monospace"
+            android:text="WHAT WEBGUARD BLOCKS"
+            android:textColor="@color/wg_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/wg_card"
+            app:cardCornerRadius="14dp"
+            app:strokeColor="@color/wg_outline"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchMasterProtection"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="All Protection ON"
+                    android:textColor="@color/wg_text_primary"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:text="Main switch for all website and browser blocking."
+                    android:textColor="@color/wg_text_secondary"
+                    android:textSize="12sp" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchBlockBrowsers"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Close Web Browsers &amp; Video Apps"
+                    android:textColor="@color/wg_text_primary" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:text="Immediately closes Chrome, Google, YouTube, X/Twitter, and other browsers when tapped. Pick individual apps in the Apps tab."
+                    android:textColor="@color/wg_text_secondary"
+                    android:textSize="12sp" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchBlockEmbedded"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Close Hidden In-App Browsers"
+                    android:textColor="@color/wg_text_primary" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:text="Stops kids from opening web pages hidden inside games, help menus, or phone Settings."
+                    android:textColor="@color/wg_text_secondary"
+                    android:textSize="12sp" />
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switchTamperGuard"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Lock Phone Settings &amp; Uninstall"
+                    android:textColor="@color/wg_text_primary" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Asks for your Parent PIN if your child tries to turn off WebGuard or uninstall it."
+                    android:textColor="@color/wg_text_secondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Parent Quick Actions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="horizontal">
+
+            <com.webguard.parental.ui.GlowBubbleButton
+                android:id="@+id/btnPause5Min"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:text="Pause 5 Min"
+                app:glowVariant="subtle" />
+
+            <com.webguard.parental.ui.GlowBubbleButton
+                android:id="@+id/btnLockApp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Lock &amp; Exit"
+                app:glowVariant="matrix" />
+        </LinearLayout>
+
+        <com.webguard.parental.ui.GlowBubbleButton
+            android:id="@+id/btnRevertAllChanges"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Revert All Changes"
+            app:glowVariant="danger" />
+
+    </LinearLayout>
+</ScrollView>

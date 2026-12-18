@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="GlowBubbleButton">
+        <attr name="glowVariant" format="enum">
+            <enum name="google" value="0" />
+            <enum name="matrix" value="1" />
+            <enum name="danger" value="2" />
+            <enum name="subtle" value="3" />
+        </attr>
+    </declare-styleable>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WebGuard</string>
+    <string name="accessibility_service_label">WebGuard Parent Controls</string>
+    <string name="accessibility_service_description">Closes web browsers and hidden in-app web pages, and locks phone settings behind your Parent PIN.</string>
+    <string name="device_admin_description">Stops your child from uninstalling WebGuard without your Parent PIN.</string>
+</resources>

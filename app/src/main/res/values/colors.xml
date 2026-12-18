@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- EthernetWizard.com Matrix-on-Black Design Tokens -->
+    <color name="wg_bg">#0A0A0A</color>
+    <color name="wg_surface">#0A0A0A</color>
+    <color name="wg_card">#161616</color>
+    <color name="wg_card_elevated">#1E1E22</color>
+    <color name="wg_outline">#2D3330</color>
+    <color name="wg_outline_accent">#5500FF41</color>
+
+    <color name="wg_primary">#00FF41</color>
+    <color name="wg_primary_dark">#00CC33</color>
+    <color name="wg_primary_container">#0D2614</color>
+    <color name="wg_on_primary">#061209</color>
+    <color name="wg_on_primary_container">#B9FFCA</color>
+
+    <color name="wg_secondary">#4A9EFF</color>
+    <color name="wg_secondary_container">#10243E</color>
+    <color name="wg_on_secondary_container">#CFE4FF</color>
+
+    <color name="wg_cyan">#00FFFF</color>
+    <color name="wg_purple">#8A2BE2</color>
+    <color name="wg_pink">#FF69B4</color>
+
+    <color name="wg_danger">#FF5252</color>
+    <color name="wg_danger_container">#2B1014</color>
+    <color name="wg_warning">#FF8C42</color>
+    <color name="wg_warning_container">#2B1A0D</color>
+
+    <color name="wg_text_primary">#E8ECE9</color>
+    <color name="wg_text_secondary">#9A9AA8</color>
+
+    <color name="wg_pin_bg">#080A09</color>
+    <color name="wg_pin_key">#171C19</color>
+</resources>
