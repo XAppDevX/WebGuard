@@ -10,6 +10,7 @@
 *Built for parents — blocks web browsers, hidden in-app browsers, and unapproved websites while keeping calls and texting working.*
 
 [![Download Latest APK](https://img.shields.io/badge/⬇_Download_Latest_APK-WebGuard_v1.7.0-00CC33?style=for-the-badge)](https://github.com/XAppDevX/WebGuard/releases/latest)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All_Rights_Reserved-FF5252?style=for-the-badge)](LICENSE)
 
 </div>
 
@@ -93,3 +94,11 @@ adb install -r app/build/outputs/apk/release/app-release.apk
 1. Bump `versionCode` and `versionName` in `app/build.gradle.kts`.
 2. Build the signed release APK (`gradle testDebugUnitTest assembleRelease`).
 3. Create a GitHub Release tagged `v<versionName>` (e.g., `v1.8.0`) and attach the signed `.apk` asset — every installed copy of WebGuard will immediately detect it via **Settings → Update**.
+
+---
+
+## ⚖️ License
+
+**Copyright © 2026 XAppDevX. All Rights Reserved.**
+
+WebGuard's source code, UI, custom Dragon & Axolotl artwork, setup video, and compiled releases are proprietary and protected under [LICENSE](LICENSE). Personal, non-commercial use of official releases from this repository is permitted; copying, modifying, redistributing, re-uploading, or commercial use without prior written permission is strictly prohibited. Third-party open-source attributions are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

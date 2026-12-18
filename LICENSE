@@ -1,0 +1,39 @@
+WebGuard — Proprietary License (All Rights Reserved)
+
+Copyright (c) 2026 XAppDevX. All Rights Reserved.
+
+1. Ownership
+All source code, user interface designs, graphics, custom Dragon and Axolotl
+artwork, icons, video guides, documentation, and compiled binary releases
+("Software") in this repository are the exclusive property of XAppDevX, except
+for third-party open-source components listed in THIRD_PARTY_NOTICES.md, which
+remain governed by their respective licenses.
+
+2. Limited Personal End-User Permission
+You are granted a limited, non-exclusive, non-transferable, revocable license
+to download and install official compiled APK releases published at
+https://github.com/XAppDevX/WebGuard solely for personal, non-commercial
+parental control use on devices you own or manage.
+
+3. Restrictions (Prohibited Without Prior Written Permission)
+Without express prior written permission from XAppDevX, you may NOT:
+  (a) Copy, reproduce, fork for redistribution, or republish the source code,
+      artwork, icons, video guides, or APK files;
+  (b) Modify, adapt, translate, or create derivative works based on the
+      Software;
+  (c) Distribute, sell, rent, lease, sublicense, upload to third-party app
+      stores (including Google Play or alternative APK mirrors), or otherwise
+      make the Software available to third parties;
+  (d) Use the Software, its code, or its branding/artwork for any commercial
+      purpose;
+  (e) Remove or alter any copyright notices, branding, or attribution.
+
+4. Disclaimer of Warranty & Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+For licensing inquiries or written permission, contact the repository owner via
+https://github.com/XAppDevX/WebGuard.
