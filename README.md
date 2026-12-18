@@ -80,23 +80,6 @@ Kids often bypass normal parental controls by tapping hidden links inside games,
 
 ---
 
-## 🛠️ For Developers / Building from Source
-
-```bash
-# Run unit tests & build release APK (JDK 17 + Android SDK API 36 / Build-Tools 35)
-gradle testDebugUnitTest assembleRelease --no-daemon
-
-# Install over USB via ADB
-adb install -r app/build/outputs/apk/release/app-release.apk
-```
-
-### Publishing a New Release (for the In-App Updater)
-1. Bump `versionCode` and `versionName` in `app/build.gradle.kts`.
-2. Build the signed release APK (`gradle testDebugUnitTest assembleRelease`).
-3. Create a GitHub Release tagged `v<versionName>` (e.g., `v1.8.0`) and attach the signed `.apk` asset — every installed copy of WebGuard will immediately detect it via **Settings → Update**.
-
----
-
 ## ⚖️ License
 
 **Copyright © 2026 XAppDevX. All Rights Reserved.**
