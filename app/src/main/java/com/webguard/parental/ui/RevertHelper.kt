@@ -23,13 +23,14 @@ object RevertHelper {
             )
             .setNegativeButton("Cancel", null)
             .setPositiveButton("Revert All Changes") { _, _ ->
-                performRevert(context)
+                revertAll(context)
                 onReverted()
             }
             .show()
     }
 
-    private fun performRevert(context: Context) {
+    /** Stops every protection component and restores the clean, disabled state. */
+    fun revertAll(context: Context) {
         val prefs = WebGuardApp.instance.prefs
         val doManager = DeviceOwnerManager(context)
 

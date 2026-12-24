@@ -32,4 +32,8 @@
 
     <color name="wg_pin_bg">#080A09</color>
     <color name="wg_pin_key">#171C19</color>
+
+    <color name="wg_wip_background">#120708</color>
+    <color name="wg_wip_red">#FF4D5E</color>
+    <color name="wg_wip_red_container">#351016</color>
 </resources>
