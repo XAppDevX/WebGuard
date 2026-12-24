@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="maintenance_message">We are working on securing this app. Please be patient. Will be working again soon!</string>
     <string name="app_name">WebGuard</string>
     <string name="accessibility_service_label">WebGuard Parent Controls</string>
     <string name="accessibility_service_description">Closes web browsers and hidden in-app web pages, and locks phone settings behind your Parent PIN.</string>
